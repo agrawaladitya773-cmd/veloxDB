@@ -4,9 +4,9 @@
 #include <unistd.h>
 #include <arpa/inet.h>
 #include <cstring>
-#include "die.h"
-#include "dosomething.h"
-#include "query.h"
+#include "utilities/die.h"
+#include "utilities/dosomething.h"
+#include "utilities/query.h"
 
 using namespace std;
 

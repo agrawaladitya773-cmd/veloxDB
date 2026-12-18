@@ -4,8 +4,8 @@
 #include <unistd.h>
 #include <arpa/inet.h>
 #include <cstring>
-#include "die.h"
-#include "dosomething.h"
+#include "utilities/die.h"
+#include "utilities/dosomething.h"
 
  using namespace std;
  
