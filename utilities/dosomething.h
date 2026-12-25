@@ -19,7 +19,7 @@ static int32_t readfull(int fd,char*buffer,size_t n){
         if(rv<=0){
             return -1; // error or EOF
         }
-        assert(rv<=n);
+        assert((size_t)(rv<=n));
         buffer+=rv; 
         n-= size_t(rv);
 
@@ -32,7 +32,7 @@ static int32_t writefull(int fd,const char*buffer,size_t n){
         if(rv<=0){
             return -1; // error
         }
-        assert(rv<=n);
+        assert((size_t)(rv<=n));
         buffer+=rv; 
         n-= size_t(rv);
 
