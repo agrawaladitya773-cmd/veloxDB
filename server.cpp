@@ -13,6 +13,7 @@
 #include <memory>
 #include <string>
 #include <algorithm>
+#include<csignal>
 #include "utilities/die.h"
 #include "utilities/ringbuffer.h"
 
@@ -127,6 +128,7 @@ while(!conn->want_close && new_req(conn)) {}
 
 
 int main() {
+    signal(SIGPIPE, SIG_IGN);
 int fd = socket(AF_INET, SOCK_STREAM, 0);
 if(fd<0){
     die("socket()");
