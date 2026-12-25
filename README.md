@@ -40,7 +40,13 @@ Each message is a 4-byte length (little-endian) followed by the payload. The max
 ## Roadmap
 
 - [ ] RESP protocol
-- [ ] `PING`, `ECHO`, `SET`, `GET`
-- [ ] Key expiry
-- [ ] Tests
+- [ ] `PING`, `ECHO`, `SET`, `GET`, `DEL`
+- [ ] Custom hash function and hashtable with incremental rehashing
+- [ ] Key expiry (`EXPIRE`, `TTL`) using a min-heap
+- [ ] AVL tree
+- [ ] Sorted sets (`ZADD`, `ZRANK`, `ZRANGE`)
+- [ ] Multi-dimensional vector storage
+- [ ] Brute-force nearest-neighbour search (cosine and Euclidean distance)
+- [ ] HNSW index for faster approximate search
 - [ ] Append-only file persistence
+- [ ] Tests (added alongside each feature)
